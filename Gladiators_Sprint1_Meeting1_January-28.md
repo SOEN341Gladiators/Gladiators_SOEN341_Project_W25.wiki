@@ -1,10 +1,10 @@
-Meeting Minutes 1
+# Meeting Minutes 1
  
 Members: Priyesh Patel, Ria Chana, Paul Nasr, Juan Carlos Bastidas and Malik Mburu
 
-Scrum Master: Priyesh Patel
-Secretary: Ria Chana
-Product Owner: Paul Nasr 
+**Scrum Master:** Priyesh Patel\
+**Secretary:** Ria Chana\
+**Product Owner:** Paul Nasr 
 
 Date and Time: January 28th, at 7:30 pm
  
@@ -24,8 +24,11 @@ Defining key responsibilities for team members and roles (who will be working on
 Determining who will handle frontend, backend, and other tasks for Sprint 1
 
 Votes: 
+Database options:
+   - MongoDB
+   - SQLite
 
-Voting on database. 
+**Result: **Unanimous decision for MongoDB
  
 Reports: N/A
  
