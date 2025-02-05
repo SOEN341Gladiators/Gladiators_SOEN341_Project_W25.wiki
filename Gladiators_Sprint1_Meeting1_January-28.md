@@ -1,4 +1,4 @@
-# Meeting Minutes 1
+# Meeting Minutes 1.1
  
 Members: Priyesh Patel, Ria Chana, Paul Nasr, Juan Carlos Bastidas and Malik Mburu
 
