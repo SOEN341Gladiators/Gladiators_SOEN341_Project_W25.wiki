@@ -44,3 +44,8 @@ Project Roles
 Ria, Malik and Juan on frontend
 Priyesh and Paul on backend
 
+
+
+--------------
+# Meeting Minutes 1.2
+
