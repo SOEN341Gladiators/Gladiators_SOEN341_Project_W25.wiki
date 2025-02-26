@@ -46,3 +46,79 @@ Project Roles
 Ria, Malik, Juan, and Zak on frontend
 Priyesh and Paul on backend
 
+--------------------------------------------
+
+# Meeting Minutes 2.2
+
+## GLADIATORS
+
+Type of meeting: regular (information/updates)
+
+Date of meeting: 25/02/2025.
+
+## Attendees: 
+List of members present. 
+1. Priyesh Patel
+2. Ria Chana
+3. Paul Nasr
+4. Juan Carlos Bastidas
+5. Malik Mburu 
+6. Zakaria El fettahi. 
+
+List of absentees (with or without excuses). 
+1. None.
+
+## Call to Order:
+
+Meeting called to order by scrum master at 19:30 for general updates on everybody's tasks/progress and added new tasks, as well as updates on Github Projects.
+
+Approval of Previous Minutes:
+* format/structure amended.
+* content approved
+
+## Agenda Items:
+
+1. Github Projects update - general use and functionality explained.
+2. Task/User story updates.
+3. Task allocations for front and backend - discussion on team coordination and schedules.
+4. Status on "Acceptance test issue" implementation.
+
+Votes:
+
+No votes were made.
+
+## Reports:
+1. Text Channels for Group Communication - Implement functionality to send messages visible to all users in a channel:
+    * Front end complete (work with backend for any necessary additions), 
+    * Back end in progress: visible messages + real time, but cant see who its sent from.
+2. Text Channels for Group Communication - Enable Admins to moderate messages (delete inappropriate ones):
+    * Assigned new tasks and responsibilities (see projects for detailed overview)
+    * Discussed different visual indicator possibilities / requirements for front end dev.
+3. Direct Messaging (DM) - Ensure conversations are private and only visible to participants:
+    * Work in progress
+4. Navigation bar:
+    * frontend implementation near done - add to all relevant pages
+    * backend implementation near done - minor additions needed
+    * Mostly functional
+
+## Open Forum or General Discussion:
+
+Team roles discussion, switch after this meeting  
+
+## Next Meeting:
+
+Unscheduled.
+
+## Adjournment:
+
+Adjourned at 20:00.
+
+Signature:
+
+Minutes by Malik Mburu.
+Finalized: ------
+
+Scrum Master: Paul Nasr\
+Secretary: Malik Mburu\
+Product Owner: Priyesh Patel
+
