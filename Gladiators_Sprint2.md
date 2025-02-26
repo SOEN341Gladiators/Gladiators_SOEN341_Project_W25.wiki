@@ -1,20 +1,33 @@
 # Meeting Minutes 2.1
 
-Members: Priyesh Patel, Ria Chana, Paul Nasr, Juan Carlos Bastidas, Malik Mburu and Zakaria El fettahi.
+## GLADIATORS
 
-Scrum Master: Priyesh Patel\
-Secretary: Malik Mburu\
-Product Owner: Paul Nasr
+Type of meeting: Sprint planning
 
-Date and Time: February 10th, at 7:00 pm
- 
-### Call to order:
+Date of meeting: 10/02/2025.
+
+## Attendees: 
+List of members present. 
+1. Priyesh Patel
+2. Ria Chana
+3. Paul Nasr
+4. Juan Carlos Bastidas
+5. Malik Mburu 
+6. Zakaria El fettahi. 
+
+List of absentees (with or without excuses). 
+1. None.
+
+## Call to order:
+
+Date and Time: February 10th, at 7:00 pm by scrum master
+
 Sprint 2 Guideline overview .\
 Sprint 2 initial scheduling for front end and back end.\
 Discussion on core tasks and priorities. 
 
  
-### Agenda Items:
+## Agenda Items:
 1. Reviewing the guideline\
 Discussing sprint 2 guideline and delivery instructions.
 2. Scheduling and timetable\
@@ -28,7 +41,7 @@ Votes:
 Front end deadline - feb 17th - majority vote. \
 "project" tab - ask TA on feb 14th - majority vote.
  
-### Reports: 
+## Reports: 
 Sprint 1 presumed success(no grade received yet ,but positive feedback from TA on feb 7th).
  
 ### Open Forum/General Discussion:
@@ -38,9 +51,17 @@ Team task allocation and setting expectations of tasks and requierments. \
 Focus on sections 2a ,3a, and 3b (see guideline). Section 2b to be done later in the month. \
 User stories + acceptance test to be done ASAP.
 
-Next Meeting: Friday February 14th
+## Next Meeting: 
+
+Friday February 14th
  
-Adjournment: 7:30 p.m. by Malik and Priyesh 
+## Adjournment: 
+
+Adjourned at 19:30 by Malik. 
+
+Scrum Master: Priyesh Patel\
+Secretary: Malik Mburu\
+Product Owner: Paul Nasr
 
 Project Roles
 Ria, Malik, Juan, and Zak on frontend
@@ -121,4 +142,8 @@ Finalized: ------
 Scrum Master: Paul Nasr\
 Secretary: Malik Mburu\
 Product Owner: Priyesh Patel
+
+Project Roles
+Ria, Malik, Juan, and Zak on frontend
+Priyesh and Paul on backend
 
