@@ -55,17 +55,22 @@ User stories + acceptance test to be done ASAP.
 
 Friday February 14th
  
-## Adjournment: 
+## Adjournment:
 
-Adjourned at 19:30 by Malik. 
+Adjourned at 19:30.
 
-Scrum Master: Priyesh Patel\
+**Signature:**
+
+Minutes by Malik Mburu. Finalized: 11/02/2025
+
+Scrum Master: Paul Nasr\
 Secretary: Malik Mburu\
-Product Owner: Paul Nasr
+Product Owner: Priyesh Patel
 
 Project Roles
 Ria, Malik, Juan, and Zak on frontend
 Priyesh and Paul on backend
+
 
 --------------------------------------------
 
@@ -73,7 +78,7 @@ Priyesh and Paul on backend
 
 ## GLADIATORS
 
-Type of meeting: regular (information/updates)
+Type of meeting: Regular (information/updates/backlog review)
 
 Date of meeting: 25/02/2025.
 
@@ -134,10 +139,9 @@ Unscheduled.
 
 Adjourned at 20:00.
 
-Signature:
+**Signature:**
 
-Minutes by Malik Mburu.
-\Finalized: 26/02/2025\
+Minutes by Malik Mburu. Finalized: 26/02/2025
 
 Scrum Master: Paul Nasr\
 Secretary: Malik Mburu\
