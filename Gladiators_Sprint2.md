@@ -53,7 +53,7 @@ User stories + acceptance test to be done ASAP.
 
 ## Next Meeting: 
 
-Friday February 14th
+Tuesday February 25th
  
 ## Adjournment:
 
