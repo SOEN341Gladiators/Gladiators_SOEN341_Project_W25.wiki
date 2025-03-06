@@ -137,7 +137,7 @@ Adjourned at 20:00.
 Signature:
 
 Minutes by Malik Mburu.
-Finalized: ------
+\Finalized: 26/02/2025\
 
 Scrum Master: Paul Nasr\
 Secretary: Malik Mburu\
