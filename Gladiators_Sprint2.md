@@ -18,6 +18,10 @@ List of members present.
 List of absentees (with or without excuses). 
 1. None.
 
+Project Roles: 
+* Ria, Malik, Juan, and Zak on frontend 
+* Priyesh and Paul on backend
+
 ## Call to order:
 
 Date and Time: February 10th, at 7:00 pm by scrum master
@@ -26,6 +30,11 @@ Sprint 2 Guideline overview .\
 Sprint 2 initial scheduling for front end and back end.\
 Discussion on core tasks and priorities. 
 
+Approval of Previous Minutes:
+* format/structure amended : 
+  * added discussions section for more in depth documentation.
+  * Modified structure
+* content approved
  
 ## Agenda Items:
 1. Reviewing the guideline\
@@ -46,10 +55,16 @@ Sprint 1 presumed success(no grade received yet ,but positive feedback from TA o
  
 ### Open Forum/General Discussion:
 From feb 7th to march 7th.
-General planning => frontend deadline by Monday 17th(1 week), so that back end team has enough time to implement their code properly.
-Team task allocation and setting expectations of tasks and requierments. \
+General planning => frontend deadline by Monday 17th(1 week), so that back end team (Priyesh and Paul) have enough time to implement their code properly.
+Team task allocation and setting expectations of tasks and requirements. \
 Focus on sections 2a ,3a, and 3b (see guideline). Section 2b to be done later in the month. \
 User stories + acceptance test to be done ASAP.
+
+Frontend tasks:
+* Zak - navigation bar implementation + formatting.
+* Malik - Create chat pages and chat blocks, basic chatting functions.
+* Juan - Reinvent the aesthetic/visual improvements + any features you deem necessary.
+* Ria - Oversee implementation of other front end members + correct and adjust.
 
 ## Next Meeting: 
 
@@ -61,16 +76,10 @@ Adjourned at 19:30.
 
 **Signature:**
 
-Minutes by Malik Mburu. Finalized: 11/02/2025
+Minutes by Malik Mburu. Finalized: 07/03/2025
 
 Scrum Master: Paul Nasr\
 Secretary: Malik Mburu\
-Product Owner: Priyesh Patel
-
-Project Roles
-Ria, Malik, Juan, and Zak on frontend
-Priyesh and Paul on backend
-
 
 --------------------------------------------
 
@@ -84,7 +93,7 @@ Date of meeting: 25/02/2025.
 
 ## Attendees: 
 List of members present. 
-1. Priyesh Patel
+1. Priyesh Patel (Product Owner)
 2. Ria Chana
 3. Paul Nasr
 4. Juan Carlos Bastidas
@@ -94,12 +103,18 @@ List of members present.
 List of absentees (with or without excuses). 
 1. None.
 
+Project Roles: 
+* Ria, Malik, Juan, and Zak on frontend 
+* Priyesh and Paul on backend
+
 ## Call to Order:
 
 Meeting called to order by scrum master at 19:30 for general updates on everybody's tasks/progress and added new tasks, as well as updates on Github Projects.
 
 Approval of Previous Minutes:
-* format/structure amended.
+* format/structure amended : 
+  * added more detail to discussions section.
+  * Fixed project roles and structure
 * content approved
 
 ## Agenda Items:
@@ -129,7 +144,20 @@ No votes were made.
 
 ## Open Forum or General Discussion:
 
-Team roles discussion, switch after this meeting  
+Team roles discussion- cycling roles so that everyone fills each role at least once. \
+Currently:   
+| Name  | Scrum Master | Secretary | Product Owner |
+| ------------- |------------- |--------|--------|
+| Priyesh Patel| ✅  | ❌ | ✅ |
+| Ria Chana  | ❌  | ✅ | ❌  |
+| Paul Nasr| ✅ | ❌ |✅ |
+| Juan Carlos Bastidas| ❌   | ❌ | ❌  |
+| Malik Mburu| ❌ | ✅ | ❌  |
+| Zakaria El fettahi| ❌  | ❌  | ❌  |
+
+SEE DISCUSSIONS TAB TO CLAIM A FUTURE ROLE.
+
+Tasks have been allocated based on previously stated requirements, for more information - see issues page and sort by member for individual task breakdown.
 
 ## Next Meeting:
 
@@ -141,13 +169,8 @@ Adjourned at 20:00.
 
 **Signature:**
 
-Minutes by Malik Mburu. Finalized: 26/02/2025
+Minutes by Malik Mburu. Finalized: 07/03/2025
 
 Scrum Master: Paul Nasr\
 Secretary: Malik Mburu\
-Product Owner: Priyesh Patel
-
-Project Roles
-Ria, Malik, Juan, and Zak on frontend
-Priyesh and Paul on backend
 
