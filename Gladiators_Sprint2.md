@@ -159,11 +159,11 @@ Currently:
 | Malik Mburu| ✅  | ✅ | ❌  |
 | Zakaria El fettahi| ❌  | ✅  | ❌  |
 
-SEE DISCUSSIONS TAB TO CLAIM A FUTURE ROLE.
+SEE PROJECTS TAB TO SEE ASSIGNED ROLES.
 
 Frontend tasks:
 * Priyesh - Code the backend for channels and deletion functionality and implement the deletetion UI elements created by the front-end team
-* Paul - Create chat pages for DMs and implement already existing UI elements.
+* Paul - Create chat pages for DMs and implement already existing UI elements to ensure privacy in DMs.
 
 Extra Tasks\
 Priyesh: Sprint Breakdown and Github Projects (Table and Board)\
