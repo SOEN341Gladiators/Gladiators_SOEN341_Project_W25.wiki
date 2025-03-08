@@ -66,9 +66,9 @@ Frontend tasks:
 * Juan - Reinvent the aesthetic/visual improvements + any features you deem necessary.
 * Ria - Oversee implementation of other front end members + correct and adjust.
 
-Extra Tasks:
-Priyesh - Create User Stories and Task Breakdown
-Ria - Create User Stories and Task Breakdown
+Extra Tasks:\
+Priyesh - Create User Stories and Task Breakdown\
+Ria - Create User Stories and Task Breakdown\
 
 ## Next Meeting: 
 
