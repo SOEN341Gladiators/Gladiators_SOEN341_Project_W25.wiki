@@ -11,9 +11,9 @@ List of members present.
 1. Priyesh Patel
 2. Ria Chana
 3. Paul Nasr
-4. Juan Carlos Bastidas
-5. Malik Mburu 
-6. Zakaria El fettahi. 
+4. Juan Carlos Bastidas (Project Owner)
+5. Malik Mburu (Scrum Master)
+6. Zakaria El fettahi (Secretary)
 
 List of absentees (with or without excuses). 
 1. None.
@@ -66,6 +66,10 @@ Frontend tasks:
 * Juan - Reinvent the aesthetic/visual improvements + any features you deem necessary.
 * Ria - Oversee implementation of other front end members + correct and adjust.
 
+Extra Tasks:
+Priyesh - Create User Stories and Task Breakdown
+Ria - Create User Stories and Task Breakdown
+
 ## Next Meeting: 
 
 Tuesday February 25th
@@ -76,10 +80,10 @@ Adjourned at 19:30.
 
 **Signature:**
 
-Minutes by Malik Mburu. Finalized: 07/03/2025
+Minutes by akaria El fettahi. Finalized: 07/03/2025
 
-Scrum Master: Paul Nasr\
-Secretary: Malik Mburu
+Scrum Master: Malik Mburu\
+Secretary: Zakaria El fettahi 
 
 --------------------------------------------
 
@@ -151,9 +155,9 @@ Currently:
 | Priyesh Patel| ✅  | ❌ | ✅ |
 | Ria Chana  | ❌  | ✅ | ❌  |
 | Paul Nasr| ✅ | ❌ |✅ |
-| Juan Carlos Bastidas| ❌   | ❌ | ❌  |
-| Malik Mburu| ❌ | ✅ | ❌  |
-| Zakaria El fettahi| ❌  | ❌  | ❌  |
+| Juan Carlos Bastidas| ❌   | ❌ | ✅   |
+| Malik Mburu| ✅  | ✅ | ❌  |
+| Zakaria El fettahi| ❌  | ✅  | ❌  |
 
 SEE DISCUSSIONS TAB TO CLAIM A FUTURE ROLE.
 
