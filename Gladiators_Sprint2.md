@@ -68,7 +68,7 @@ Frontend tasks:
 
 Extra Tasks:\
 Priyesh - Create User Stories and Task Breakdown\
-Ria - Create User Stories and Task Breakdown\
+Ria - Create User Stories and Task Breakdown
 
 ## Next Meeting: 
 
@@ -162,6 +162,10 @@ Currently:
 SEE DISCUSSIONS TAB TO CLAIM A FUTURE ROLE.
 
 Tasks have been allocated based on previously stated requirements, for more information - see issues page and sort by member for individual task breakdown.
+
+Tasks\
+Priyesh: Sprint Breakdown and Github Projects (Table and Board)\
+Ria: Sprint Breakdown and Github Projects (Table and Board)
 
 ## Next Meeting:
 
