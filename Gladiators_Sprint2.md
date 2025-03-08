@@ -161,9 +161,11 @@ Currently:
 
 SEE DISCUSSIONS TAB TO CLAIM A FUTURE ROLE.
 
-Tasks have been allocated based on previously stated requirements, for more information - see issues page and sort by member for individual task breakdown.
+Frontend tasks:
+* Priyesh - Code the backend for channels and deletion functionality and implement the deletetion UI elements created by the front-end team
+* Paul - Create chat pages for DMs and implement already existing UI elements.
 
-Tasks\
+Extra Tasks\
 Priyesh: Sprint Breakdown and Github Projects (Table and Board)\
 Ria: Sprint Breakdown and Github Projects (Table and Board)
 
