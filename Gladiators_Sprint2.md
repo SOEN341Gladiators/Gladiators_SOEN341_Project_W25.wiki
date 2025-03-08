@@ -79,7 +79,7 @@ Adjourned at 19:30.
 Minutes by Malik Mburu. Finalized: 07/03/2025
 
 Scrum Master: Paul Nasr\
-Secretary: Malik Mburu\
+Secretary: Malik Mburu
 
 --------------------------------------------
 
@@ -172,5 +172,5 @@ Adjourned at 20:00.
 Minutes by Malik Mburu. Finalized: 07/03/2025
 
 Scrum Master: Paul Nasr\
-Secretary: Malik Mburu\
+Secretary: Malik Mburu
 
