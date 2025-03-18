@@ -28,10 +28,10 @@ List of absentees (with or without excuses).
 
 
 ## Approval of Previous Minutes:
-* format/structure amended : 
-  * added more detail to discussions section.
+* Format/structure amended : 
+  *Added more detail to discussions section.
   * Fixed project roles and structure
-* content approved
+* Content approved
 
 ## Agenda Items:
 1. Reviewing the guidelines
@@ -71,7 +71,7 @@ From March 9th to March 21st.
 ## Frontend tasks:
 * Frontend team to adapt the existing software to the new chat functionalities.
 
-## Extra Tasks:\
+## Extra Tasks:
 Priyesh & Ria - Create User Stories and Task Breakdown.\
 Malik & Juan - Keep working on CI/CD pipeline and unit tests.
 
@@ -120,8 +120,8 @@ List of absentees (with or without excuses).
 * Priyesh and Paul on backend.
 
 ## Approval of Previous Minutes:
-* format/structure approved.
-* content approved.
+* Format/structure approved.
+* Content approved.
 
 ## Agenda Items:
 
@@ -146,7 +146,7 @@ Fix the following issues:
 1. When an admin opens a default channel, they are not able to change to another default channel, they can only select a private channel or go back to choose another default channel.
 2. A user (non-admin) is not able to choose which default channel to start chatting in, and they are not ablechat in any of them. He can only start chatting in a private channel.
 
-## Extra Tasks\
+## Extra Tasks
 Priyesh & Ria - Finish up User Stories/Tasks on Github.\
 Malik & Juan - Keep working on CI/CD pipeline and unit tests.
 
