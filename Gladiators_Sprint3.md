@@ -138,7 +138,7 @@ List of absentees (with or without excuses).
 3. Status on CI/CD Pipeline and Acceptance Tests.
 * Pipeline has not been fully implemented yet.
 * Priority from now to deadline.
-* Automated acceptance tests are in place, covering key functionalities.
+* Most automated acceptance tests are in place, covering key functionalities.
 
 Votes:
 
