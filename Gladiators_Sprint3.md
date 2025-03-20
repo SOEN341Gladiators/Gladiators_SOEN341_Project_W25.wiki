@@ -34,15 +34,18 @@ List of absentees (with or without excuses).
 * Content approved
 
 ## Agenda Items:
-1. Reviewing the guidelines
-2. Discussing sprint 3 guidelines and delivery instructions.
-3. Discussion relevant sprint 3 user stories and task breakdown needed.
-
-2. Scheduling and timetable\
-Discussing the plan for the upcoming weeks / work order.
-
-3. Code reutilization \
-Discussion on how we can efficiently reuse previously made software, specially for frontend.
+1. Discussing sprint 3 guidelines and delivery instructions.
+* Went over the document on Moodle for sprint 3.
+2. Discussion relevant sprint 3 user stories and task breakdown needed.
+* Agreed on Task division and assignation.
+3. Scheduling and timetable
+* Discussing the plan for the upcoming weeks / work order.
+* Discussion on team availability and task distribution was held to optimize workflow over the coming weeks
+4. Code reutilization 
+* Discussion on how we can efficiently reuse previously made software, specially for frontend.
+* Will be voted on.
+* Best practices for integrating legacy code with new features were discussed, including testing protocols.
+* Will be discussed again next meeting to assess progress.
 
 Votes:
 Code reutilization - majority vote. \
@@ -126,8 +129,16 @@ List of absentees (with or without excuses).
 ## Agenda Items:
 
 1. Backend tasks progress update
+* Tasks discussed last meeting finished and implemented and are now up for testing.
+* Need for fixing minor issues (see Tasks).
+* A few tasks have been reprioritized based on recent feedback from user testing.
 2. Github Tasks/User story updates.
+* User Stories and Task Breakdown up on Github.
+* Finalize the acceptance criteria for user stories to ensure clarity before the next development cycle.
 3. Status on CI/CD Pipeline and Acceptance Tests.
+* Pipeline has not been fully implemented yet.
+* Priority from now to deadline.
+* Automated acceptance tests are in place, covering key functionalities.
 
 Votes:
 
