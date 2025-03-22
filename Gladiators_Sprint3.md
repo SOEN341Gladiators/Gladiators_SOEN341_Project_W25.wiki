@@ -111,14 +111,15 @@ Date and time: March 17th, at 18:30 by scrum master.
 
 ## Attendees: 
 List of members present. 
-1. Priyesh Patel. 
+1. Priyesh Patel.
 2. Ria Chana. (Scrum Master)
-3. Juan Carlos Bastidas. (Product Manager)
-4. Zakaria El fettahi. (Product Owner)
+3. Paul Nasr.
+4. Juan Carlos Bastidas. (Secretary)
+5. Malik Mburu.
+5. Zakaria El Fettahi. (Product Owner)
 
 List of absentees (with or without excuses). 
-1. Malik Mburu.
-2. Paul Nasr.
+1. None
 
 ## Project Roles: 
 * Ria, Malik, Juan, and Zak on frontend. 
