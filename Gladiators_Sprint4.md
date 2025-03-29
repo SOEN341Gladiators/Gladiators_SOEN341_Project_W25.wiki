@@ -80,7 +80,7 @@ Monday, March 31st.
 
 ## Adjournment:
 
-Adjourned at 20:25 by scrum master.
+Adjourned at 20:27 by scrum master.
 
 ## Signature:
 
