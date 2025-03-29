@@ -26,52 +26,53 @@ List of absentees (with or without excuses).
 * Ria, Malik, Juan, and Zak on frontend 
 * Priyesh and Paul on backend
 
-
 ## Agenda Items:
 1. Discussing sprint 4 guidelines and delivery instructions.
-* Went over the document on Moodle for sprint 4.
+* Went over the document on Moodle for sprint 4. The Scrum master has informed the team to look at the sprint 4 rubric individually before the next meeting.
 2. Discussion of relevant sprint 4 user stories and task breakdown needed.
-* Agreed on Task division and assigned backend work. Priyesh will take the Emoji support and Custom feature #1: Editing messages. Paul will take Quoted Reply and Custom Feature #2: Allowing admins to remove users from a channel.
+* Agreed on Task division and assigned backend work. Priyesh will take on the coding tasks for the user stories of Emoji support and Custom feature #1: Editing messages. Paul will take on the coding tasks for quoted Reply and Custom Feature #2: T.B.D.
 3. Scheduling and timetable
 * Discussing the plan for the upcoming weeks/work order. 
-* Discussion on team availability and task distribution was held to optimize workflow over the coming weeks.
-
-**Results of the discussion:** 
-
-4. Code reutilization 
-* Discussion on how we can efficiently reuse previously made software, especially for the front end. The current plan based on the discussion, is to use the page that the admins use to create a team and modify it so that a user who wishes to create a team will have a similar page to interact with.
-* Best practices for integrating legacy code with new features were discussed, including testing protocols.
-* Will be discussed again next meeting to assess progress.
+* Discussion on task distribution was held to optimize workflow over the coming weeks (see **Open Forum/General Discussion** for task allocations).
+4. Front-end code
+* Priyesh & Paul will contact the front-end team if help is needed with the new features. Current approach is to maximize code re-use on the front-end to accelerate development time and reduce code complexity.
 
 Votes:
-Maximize front-end code reuse - majority vote. \
+Maximize front-end code reuse - majority vote. 
+Custom feature #1: Edit messages
+Custom feature #2: Awaiting responses on the poll.
 
 ## Reports: 
 No grade yet for sprint 3.
 
 ## Open Forum/General Discussion:
-From March 9th to March 21st.
+From March 25th to April 9th.
 
 *For the Frontend, code reutilization will be prioritized, therefore only minimal work is needed.
 *Team task allocation and setting expectations of tasks and requirements.
 *User stories and acceptance tests to be done by next meeting.
 
 ## Backend tasks:
-**Text channel enhancements:**
-* Upon login, there is a set of default channels that get loaded up
-* Admins can create other global default channels
-* Users can now create their private channels 
-* Users can invite people to their private channels
-* Users can request access to join another user's private channel
-* Users can view & manage the requests to join their channel
-* Users can leave a channel
+**Emoji Support enhancement:**
+* Implement emoji selector API
 
-## Frontend tasks:
-* The frontend team will adapt the existing software to the new chat functionalities.
+**Quoted Reply**
+* Message input field with @mention support
+* API endpoint to send messages with a quotedMessageID
+
+**Custom feature 1: Editing sent messages**
+* Messages should have an "Edit" option for the sender
+* Inline text input field for editing messages
+* Display an edited label next to modified messages
+* Real-time update of the message in the chat window
+* API endpoint to edit the existing message
 
 ## Extra Tasks:
-Priyesh & Ria - Create User Stories and Task Breakdown.\
-Malik & Juan - Continue working on CI/CD pipeline and unit tests.
+Ria - Create User Stories and Task Breakdown for the new custom feature + Orgaize Github Repo\
+Malik - Continue working on CI/CD pipeline & unit tests.
+Zack -  Repair 5 code bugs with documentation and reports
+Priyesh & Paul: Code review (see Instruction #9 in Sprint 4 instruction document)
+Team - Presentation slides + report
 
 ## Next Meeting: 
 
@@ -83,9 +84,9 @@ Adjourned at 20:25 by scrum master.
 
 ## Signature:
 
-Minutes by Juan Carlos Bastidas. Finalized: 12/03/2025
+Minutes by Priyesh Patel. Finalized: 12/03/2025
 
-Scrum Master: Ria Chana\
-Secretary: Juan Carlos Bastidas
+Scrum Master: Malik Mburu\
+Secretary: Priyesh Patel
 
 --------------------------------------------
